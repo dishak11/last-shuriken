@@ -7,8 +7,4 @@ audio/sfx.wav
 __pycache__/
 *.blend1
 .DS_Store
-media/
 *.wav
-*.png
-*.jpg
-*.mp4
