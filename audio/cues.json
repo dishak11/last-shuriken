@@ -1,0 +1,5 @@
+{"fps": 24, "events": [
+ {"t": 4.60, "kind": "tink"}, {"t": 6.30, "kind": "hm (bassoon/pizz)"}, {"t": 8.20, "kind": "swish windup"},
+ {"t": 9.25, "kind": "release whoosh"}, {"t": 11.25, "kind": "THUNK"}, {"t": 11.90, "kind": "D major swell"},
+ {"t": 13.50, "kind": "sparkle"}, {"t": 14.60, "kind": "landing"}, {"t": 16.20, "kind": "theme major"},
+ {"t": 17.50, "kind": "petal gust"}, {"t": 19.00, "kind": "pat + tonic"}]}
